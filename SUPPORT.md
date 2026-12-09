@@ -1,13 +1,14 @@
 # 使用与支持
 
-歇刻v2当前为macOS开发版本，支持已验证的Apple Silicon；Intel、Universal和Mac App Store正式发行尚未验收。安装与公开版本见[Releases](https://github.com/haers/zhao-xieke-releases/releases)，没有发布包时不把本地测试包当成已公证版本。
+歇刻 v2 目前提供 Apple Silicon 预览版，支持 macOS 14 及以上。安装包采用 ad-hoc 签名，尚未经过 Apple 公证。[公开版本](https://github.com/haers/zhao-xieke-releases/releases) · [安装与使用帮助](https://haers.github.io/help/?product=xieke#faq-title)
 
 - 从顶部菜单栏图标打开设置。提醒计划管理提醒，时间安排控制生效星期及免打扰，提醒设置提供共同外观和提前通知，通用管理主题/界面背景/语言/时区/快捷键/应用排除，关于提供版本、更新、备份与集成。
 - 菜单栏常驻；Dock图标可独立开关。关闭设置只是收起窗口，不退出后台调度；退出应用使用菜单栏菜单。
 - 默认快捷键只在歇刻窗口内生效。开启全局前自行检查占键冲突；录入时先点击控件再按组合键。
 - 系统通知需要macOS允许通知及横幅；拒绝后可从权限弹窗进入系统设置。免打扰与手动暂停是不同原因，取消一种不保证另一种结束。
+- 在「提醒方案」菜单可导出当前休息计划，或导入同格式的计划文件。导入前可预览规则与安排，确认后新增方案，当前方案继续运行。
 - 关于页可导出全量用户设置JSON并预览恢复。备份不包含系统权限、购买授权、MCP访问权限、日志或临时运行状态；妥善保存，正文及排除应用名称可能包含个人信息。
-- 关于页产品图标连续点击八次进入诊断，可查看日志/配置位置，或导出诊断ZIP。日志按app、reminders、performance、integrations分类，说明见[常态诊断](docs/configuration/diagnostics.md)。只接受当前配置模型，手写前先备份并按Schema校验，不复制别人的整个配置覆盖自己。
+- 关于页产品图标连续点击八次进入诊断，可查看日志/配置位置，或导出诊断ZIP。日志按app、reminders、performance、integrations分类。只接受当前配置模型，手写前先备份并按Schema校验，不复制别人的整个配置覆盖自己。
 - 更新安装失败时保留错误文字及当前版本，稍后重试或从可信Releases手动安装；不要下载来历不明的签名或关闭系统安全机制。
 
 反馈入口：[提交问题](https://github.com/haers/zhao-xieke-releases/issues/new/choose)。请提供版本/源码提交、macOS版本与芯片、提醒展示方式、复现步骤、预期与实际；涉及原生焦点、全屏或快捷键时注明当时前台应用的类别。可提供诊断包或相关日志片段，分享前检查路径与提醒标识并脱敏；不要上传整份preferences、备份、购买凭据、MCP连接配置或签名私钥。安全问题按[安全政策](SECURITY.md)处理。
