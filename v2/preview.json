@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0-alpha.68",
-  "notes": "# 歇刻 2.0.0-alpha.68\n\n- 时间输入统一提供小钟按钮和小时/分钟选择面板，保留手动分段录入，不再依赖浏览器私有按钮。\n- 数字输入框在公共组件层统一隐藏原生箭头；公共浮层边框使用主题颜色。\n- 保留“次日”固定占位，手输、点选、午夜语义和原有保存流程一致。\n",
-  "pub_date": "2026-11-20T14:30:30.000Z",
+  "version": "2.0.0-alpha.69",
+  "notes": "# 歇刻 2.0.0-alpha.69\n\n- 提醒方案支持导入和导出通用休息计划，可与个人助手交换。\n- 导入时可先查看方案名称、提醒规则和安排。确认后新增方案，现有方案继续运行。\n- 导出的文件保留日期规则、免打扰时段、休息安排和提醒文字。\n",
+  "pub_date": "2026-12-09T21:39:36.000Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSenZLdzFUZHJlMEVVMC9TU1oyZG1ERWxGdWJOL2hIU24ranZmREh5YzF4a2s1R1VqWUIwV2ZPbllydkUxeU1KM2ZoVE9CS2pSbFJsbzVveWFZVkUwOHhqNkZ0SGV3SWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1MTg4MTU0CWZpbGU65q2H5Yi7LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjAuMC1hbHBoYS42OAowUDdSM24wbFNhRG9MLzlCbFFsRnVGSUxXUEJ4R3FYckw0WlVqalJ5c0JRVUFSbERCb3hGeWt3azRNSFVsL094STZaSkdYMEJYTWlVSXhsMlVBOWhDQT09Cg==",
-      "url": "https://github.com/haers/zhao-xieke-releases/releases/download/zhao-xieke-v2.0.0-alpha.68/Zhao-Xieke_2.0.0-alpha.68_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSenZLdzFUZHJlME9oVlJQYzZsMzBwUXg2M0xuRHBZK2UxNEFEV1JaQU9BdnFwaVhJOEhReHlHSDRVamViZU1TZGNKM2ZHU2FKcHFwTnkyKzY2QUJRVE8yaW1Jbm9rL1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUyOTMxCWZpbGU65q2H5Yi7LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjAuMC1hbHBoYS42OQpVdkxGejRwM2txbzNVSTRLaW5ZSzhnZnR0cVZpdDY5RWR1ZFpQeEhqMzRFOTBkUXE1dENSeTJ3V0crU2xtYWc1RkNsdWp2MDA4Z2VNamdOdTc0dXVDUT09Cg==",
+      "url": "https://github.com/haers/zhao-xieke-releases/releases/download/zhao-xieke-v2.0.0-alpha.69/Zhao-Xieke_2.0.0-alpha.69_aarch64.app.tar.gz"
     }
   }
 }
