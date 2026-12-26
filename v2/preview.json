@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0-alpha.70",
-  "notes": "# 歇刻 2.0.0-alpha.70\n\n- 修复使用自定义图片时，休息窗口偶尔先闪过绿色底色的问题。\n- 多屏提醒会等各屏图片就绪后一起显示，倒计时和提示音从窗口显示时开始。\n- 图片损坏或加载超过两秒时，先用纯色背景显示提醒。纯色提醒仍直接显示。\n",
-  "pub_date": "2026-12-26T02:55:05.000Z",
+  "version": "2.0.0-alpha.71",
+  "notes": "# 歇刻 2.0.0-alpha.71\n\n- 更换日期与时区组件，保留现有提醒计划、免打扰时段和备份格式。\n- 更新 MCP 组件，原有客户端连接方式不变。\n",
+  "pub_date": "2026-12-26T03:36:41.000Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSenZLdzFUZHJlMENYMjErbjB0aEJiaSswNWd6Ump5VGhjL2RMbVN6Y0VVUDRvY2Z2OU1WT21pYlRXWXd4a0VJekRyZnZSRUFhbzBDSTMwRmlDM2xudUVmYTREUnUwcHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU0MDQ3CWZpbGU65q2H5Yi7LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjAuMC1hbHBoYS43MApLdFZQTm9MQTBKWndLa3VKcFBVdFNnWlliUlArWEJOMTdkN09wekdnMU1GQlMxbkdTb1pFM0JPNWJMNTYrZTdLdTRPY0w2MGp6bStVTzJmWUMrbUFDZz09Cg==",
-      "url": "https://github.com/haers/zhao-xieke-releases/releases/download/zhao-xieke-v2.0.0-alpha.70/Zhao-Xieke_2.0.0-alpha.70_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSenZLdzFUZHJlMFBRbUlkZ095YUpubHo2VUlndGsxbFYxdndCcFhtZjdicVh1Szl5N1czTTd3b1p5Y2tFM0wzTWtBYVdDd2tIcUNTTDVOQklPbjVianRFekkzZElvYmdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU2NTM2CWZpbGU65q2H5Yi7LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjAuMC1hbHBoYS43MQpvS0EwUjAxZGF0b1A3UlJJRGEwMVdlTTVrM2kxVDRWa0xHbFB6Sk14bkNudVBtY1pqNi84QW8vK3lqenZlWFJsZDIvekhkSXhQTS9KS1pINlhvaHhEUT09Cg==",
+      "url": "https://github.com/haers/zhao-xieke-releases/releases/download/zhao-xieke-v2.0.0-alpha.71/Zhao-Xieke_2.0.0-alpha.71_aarch64.app.tar.gz"
     }
   }
 }
