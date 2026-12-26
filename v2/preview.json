@@ -1,11 +1,11 @@
 {
-  "version": "2.0.0-alpha.69",
-  "notes": "# 歇刻 2.0.0-alpha.69\n\n- 提醒方案支持导入和导出通用休息计划，可与个人助手交换。\n- 导入时可先查看方案名称、提醒规则和安排。确认后新增方案，现有方案继续运行。\n- 导出的文件保留日期规则、免打扰时段、休息安排和提醒文字。\n",
-  "pub_date": "2026-12-09T21:39:36.000Z",
+  "version": "2.0.0-alpha.70",
+  "notes": "# 歇刻 2.0.0-alpha.70\n\n- 修复使用自定义图片时，休息窗口偶尔先闪过绿色底色的问题。\n- 多屏提醒会等各屏图片就绪后一起显示，倒计时和提示音从窗口显示时开始。\n- 图片损坏或加载超过两秒时，先用纯色背景显示提醒。纯色提醒仍直接显示。\n",
+  "pub_date": "2026-12-26T02:55:05.000Z",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSenZLdzFUZHJlME9oVlJQYzZsMzBwUXg2M0xuRHBZK2UxNEFEV1JaQU9BdnFwaVhJOEhReHlHSDRVamViZU1TZGNKM2ZHU2FKcHFwTnkyKzY2QUJRVE8yaW1Jbm9rL1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODUyOTMxCWZpbGU65q2H5Yi7LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjAuMC1hbHBoYS42OQpVdkxGejRwM2txbzNVSTRLaW5ZSzhnZnR0cVZpdDY5RWR1ZFpQeEhqMzRFOTBkUXE1dENSeTJ3V0crU2xtYWc1RkNsdWp2MDA4Z2VNamdOdTc0dXVDUT09Cg==",
-      "url": "https://github.com/haers/zhao-xieke-releases/releases/download/zhao-xieke-v2.0.0-alpha.69/Zhao-Xieke_2.0.0-alpha.69_aarch64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSenZLdzFUZHJlMENYMjErbjB0aEJiaSswNWd6Ump5VGhjL2RMbVN6Y0VVUDRvY2Z2OU1WT21pYlRXWXd4a0VJekRyZnZSRUFhbzBDSTMwRmlDM2xudUVmYTREUnUwcHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjU0MDQ3CWZpbGU65q2H5Yi7LmFwcC50YXIuZ3oJdmVyc2lvbjoyLjAuMC1hbHBoYS43MApLdFZQTm9MQTBKWndLa3VKcFBVdFNnWlliUlArWEJOMTdkN09wekdnMU1GQlMxbkdTb1pFM0JPNWJMNTYrZTdLdTRPY0w2MGp6bStVTzJmWUMrbUFDZz09Cg==",
+      "url": "https://github.com/haers/zhao-xieke-releases/releases/download/zhao-xieke-v2.0.0-alpha.70/Zhao-Xieke_2.0.0-alpha.70_aarch64.app.tar.gz"
     }
   }
 }
